@@ -222,7 +222,7 @@ const heightStyle = `--embed-h-desktop: ${frameHeight.desktop}px; --embed-h-tabl
             <h2 class="embed__title text-h2">{title}</h2>
             {text && <p class="embed__text text-body">{text}</p>}
             <Link label="Open 3D World" href={fullScreenUrl} action={worldInSite ? 'page' : 'external'} />
-            <p class="embed__note text-caption">Opens the full-screen 3D World. Best on a tablet or computer.</p>
+            <p class="embed__note text-caption">Opens the 3D World full screen.</p>
             {showZones && zoneList.length > 0 && (
               <ol class="embed__zones-list embed__zones-list--mobile" role="list" aria-label="Jump to a zone in the 3D World">
                 {zoneList.map((z) => (

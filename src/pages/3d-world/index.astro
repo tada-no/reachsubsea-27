@@ -22,30 +22,23 @@ import { faqsFor, faqHubHref } from '../../data/faqs';
 
 const base = import.meta.env.BASE_URL;
 
-// How it works (Q102): one card per thing you do, each image showing it in the world (screenshots from reach-world
+// How it works (Q102; two cards since Q192, the careers route is not in the film version): one card per thing you do, each image showing it in the world (screenshots from reach-world
 // review/shots and Ross, 6 Oct 2026; clean renders asked of the 3D World chat, docs/prompts/3d-world-embed.md §8)
 const howItWorks: CardField[] = [
   {
     media: 'image-top',
     surface: 'white',
-    title: 'Fly between four zones',
-    description: 'Use the arrows to step between subsea infrastructure, an oil field, offshore wind and production monitoring, and drag to look around. Or jump straight to a zone from the cards below.',
+    // 3 Dec 2026 (Q192): the world is now a film presentation, so no flying or dragging to look around
+    title: 'Switch between four zones',
+    description: 'Use the arrows to move between subsea infrastructure, an oil field, offshore wind and production monitoring. Or jump straight to a zone from the cards below.',
     image: { src: `${base}images/world-step-zones.jpg`, alt: 'The 3D World at Subsea Infrastructure: the zone name between two arrows, pins on the ROVs at the template, and the welcome panel listing the zones', focalPoint: { x: 0.5, y: 0 } },
   },
   {
     media: 'image-top',
     surface: 'white',
     title: 'Click any vessel or ROV',
-    description: 'Pins mark the vessels and ROVs at work. Click one to open a panel on what it is and the job it’s doing, or watch a ZeeROV launch from an uncrewed vessel.',
+    description: 'Pins mark the vessels and ROVs at work. Click one to move in close and open a panel on what it is and the job it’s doing.',
     image: { src: `${base}images/world-step-panel.jpg`, alt: 'Reach Remote 1 selected in the 3D World, with its panel open beside it', focalPoint: { x: 0.5, y: 0 } },
-  },
-  {
-    media: 'image-top',
-    surface: 'white',
-    // Q186 (16 Nov 2026): was "Take the controls" (Pilot mode), parked in the world for launch (reach-world v182)
-    title: 'Follow the careers route',
-    description: 'Open From ship to seabed from the welcome panel: five stops, about two minutes, each a Reach asset at work with the people behind it.',
-    image: { src: `${base}images/world-step-tour.jpg`, alt: 'The careers route in the 3D World: the Surveyor ROV scanning a pipeline, with its panel open at stop 2 of 5, Surveyors', focalPoint: { x: 0.5, y: 0 } },
   },
 ];
 
@@ -57,7 +50,7 @@ const zoneCards: CardField[] = worldZones.map((z) => ({
   title: z.label,
   description: z.blurb,
   scope: z.assets,
-  action: { label: 'Fly to this zone', url: worldZoneUrl(z.zone, worldPath), action: 'page', context: z.label },
+  action: { label: 'Go to this zone', url: worldZoneUrl(z.zone, worldPath), action: 'page', context: z.label },
 }));
 
 const faqItems = faqsFor('3d-world');
@@ -71,7 +64,7 @@ const faqItems = faqsFor('3d-world');
       animate
       breadcrumb={[{ label: 'Home', href: base }, { label: 'Explore 3D World' }]}
       title="Explore Reach in 3D"
-      lead="Fly between four working zones and click any vessel, ROV or structure to see what it does."
+      lead="Step through four working zones and click any vessel or ROV to see the job it’s doing."
       image={{ src: `${base}images/world-hero.jpg`, alt: '', focalPoint: { x: 0.72, y: 0.5 } }}
       actions={[{ label: 'Launch 3D World', url: worldPath }]}
     />
@@ -85,12 +78,12 @@ const faqItems = faqsFor('3d-world');
         title: 'How it works',
         intro: 'Four working sites, each a different operation carried out by a different mix of vessels and ROVs: our subsea, survey and monitoring work in one place.',
         meta: [
-          { icon: 'device-desktop', text: 'Best on a computer or tablet' },
+          { icon: 'devices', text: 'Works on phone, tablet and computer' },
           { icon: 'browser', text: 'Runs in your browser' },
         ],
         action: { label: 'Our services', url: '/services/', action: 'page' },
       }}
-      layout="3-columns"
+      layout="2-columns"
       media="image-top"
       surface="white"
       cards={howItWorks}
@@ -112,7 +105,7 @@ const faqItems = faqsFor('3d-world');
     <Accordion
       sectionHeader={{
         title: 'Frequently asked questions',
-        intro: 'About our interactive 3D operations environment.',
+        intro: 'About the Reach Subsea 3D World.',
         action: { label: 'See all FAQs', url: faqHubHref('3d-world') },
       }}
       layout="split"

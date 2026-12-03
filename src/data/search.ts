@@ -87,7 +87,7 @@ const pages: SearchEntry[] = [
     return page(s.title, s.href, 'Services', s.summary, `${s.short} ${s.scope.join(' ')}`);
   }),
   page('Research & Publications', '/services/technology-innovation/research-publications/', 'Services', 'Conference papers and journal articles co-authored by our geophysics and monitoring teams, published continuously since 2013.', 'papers science research'),
-  page('Explore 3D World', '/3d-world/', 'Services', 'Fly between four working zones and click any vessel, ROV or structure to see what it does.', '3d world interactive'),
+  page('Explore 3D World', '/3d-world/', 'Services', 'Step through four working zones and click any vessel or ROV to see the job it’s doing.', '3d world interactive zones'),
   page('Fleet overview', '/assets/', 'Assets', 'High-specification crewed and uncrewed vessels, both equipped with work-class ROVs and survey systems.', 'assets fleet vessels ships rovs usv equipment'),
   page('Projects', '/projects/', 'Projects', 'Subsea, survey and monitoring work from the North Sea to Western Australia, with crewed vessels and the uncrewed Reach Remote.', 'case studies track record references'),
   page('About Reach Subsea', '/company/', 'Company', vision.text, 'about us company history values who we are'),

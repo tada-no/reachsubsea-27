@@ -21,10 +21,8 @@ import SplitMedia from '../../blocks/SplitMedia.astro';
 import CardGrid from '../../blocks/CardGrid.astro';
 import CardBento from '../../blocks/CardBento.astro';
 import Accordion from '../../blocks/Accordion.astro';
-import Embed from '../../blocks/Embed.astro';
 import CtaBand from '../../blocks/CtaBand.astro';
 import { navSections } from '../../data/navigation';
-import { worldCareersUrl, worldCareersPath } from '../../data/world';
 import { pickFigures } from '../../data/key-figures';
 import { hrManager, vacancies, thrive, trainees, recruiter } from '../../data/careers';
 import type { CardField } from '../../lib/types';
@@ -151,20 +149,8 @@ const siblingCards: CardField[] = [
       image={{ src: `${base}images/${trainees.image.file}`, alt: trainees.image.alt, focalPoint: trainees.image.focalPoint }}
     />
 
-    {/* The 3D World's careers route (reach-world v45+): the same poster embed as Home, opened on its careers view.
-        Wording is the world's own start view ("From ship to seabed", the five stops). 11 Nov 2026: the survey-line game
-        ("pilot the mini-ROV") is parked in the world (v144), so the text drops it and the poster is the tour's Surveyors stop. */}
-    <Embed
-      anchor="try-it-in-3d"
-      type="3d-world"
-      state="poster"
-      eyebrow="Try it in 3D"
-      title="From ship to seabed"
-      text="Five stops, about two minutes: each one a Reach asset at work, with the role behind it. An 18 MB scene, best on a tablet or computer."
-      worldUrl={worldCareersUrl}
-      fullScreenUrl={worldCareersPath}
-      poster={{ src: `${base}images/3d-world-careers-poster.jpg`, alt: 'The Surveyor ROV flying along a seabed pipeline on its tether in the Reach Subsea 3D World' }}
-    />
+    {/* The 3D World careers block ("From ship to seabed") was here: removed 3 Dec 2026 (Q192), the careers route is
+        not in the film version of the world. */}
 
     {/* SAMPLE: a 20 Sep 2026 snapshot of the HR-Manager list (src/data/careers.ts); the developer's feed replaces it */}
     <CardGrid

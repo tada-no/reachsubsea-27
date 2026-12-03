@@ -14,6 +14,16 @@ Context: Ross: the EU label on Reach Remote 3 & 4 should be "Funded by the Europ
 
 ## Answered log
 
+### Q192. 3D World wording for the film version (3 Dec 2026)
+
+The client changed how the 3D World works: it becomes a presentation where every camera move is a pre-rendered film (reach-world `film-demo/`), so visitors can no longer fly, drag or zoom. The pins, side panels and zone switcher stay. Ross: "we need to reword how we talk about the world".
+- [x] Keep the name "3D World" (only the descriptions change)
+- [ ] Rename it
+- [x] Describe only the pins and zones: the careers route ("From ship to seabed") and "Watch the launch" are not in the film version yet
+- [ ] Keep the careers route and the launch
+
+Changed: the /3d-world/ hero lead, the How it works cards (now two: "Switch between four zones", "Click any vessel or ROV"; the careers route card is gone), "Works on phone, tablet and computer" in place of "Best on a computer or tablet", "Go to this zone" on the zone cards, the three FAQs (no 20 MB scene, phones are fine), the search entry, the Services embed ("See our operations in 3D", no 18 MB note) and the embed's full-screen note. Zone 3 lists Surveyor 2 instead of the DriX (parked, not filmed). The Careers page's 3D World block is removed. The live WordPress site has no 3D World wording since the links came out on 1 Dec, so these are for when it goes back in.
+
 ### Q191. gWatch ROV photo without the Octio logo (26 Nov 2026)
 
 Ross sent a new photo to replace `rov-zeerov-gwatch.jpg` ("the old/current one has an Octio logo on it"): a Supporter WROV carrying a Reach-branded gWatch unit just above the sea, 2000 × 1289, saved at 1240 × 799 under the same name so WordPress only replaces the file. Used on the Monitoring intro, the ASUMO project (its page, the Projects list, related cards such as DIGIMON), the Survey & monitoring equipment asset and a Home LinkedIn post. Checked at 1440, 1100, 800 and 375 and the production build. Still showing Octio: `project-ormen-lange.jpg` (Ormen Lange gravimetry project). Later the same day the file was renamed `gWatch2020-REACH-web.jpg` to match the WordPress upload (Ross: "Update the git site with the new gWatch image name"); the live site serves it as `gWatch2020-REACH-web-scaled-e1795693403553.jpg`, slightly tighter crop.

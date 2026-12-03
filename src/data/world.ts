@@ -59,8 +59,9 @@ export const worldZones: WorldZone[] = [
     slug: 'wind',
     zone: 3,
     label: 'Offshore Wind & Renewables',
-    blurb: 'Floating wind turbines moored to the seabed. An electric ROV inspects a mooring line while the DriX maps the seabed.',
-    assets: ['DriX', 'Reach Remote 2', 'ZeeROV 2'],
+    // Q192 (3 Dec 2026): the DriX is parked in the world and not in the film version; Surveyor 2 runs the export cable
+    blurb: 'Floating wind turbines moored to the seabed. An electric ROV inspects a mooring line while a survey ROV follows the export cable.',
+    assets: ['Reach Remote 2', 'ZeeROV 2', 'Surveyor 2'],
     image: { src: 'images/world-zone-3.jpg', alt: 'Floating wind turbines on a calm sea, with a support vessel in the distance' },
   },
   {
