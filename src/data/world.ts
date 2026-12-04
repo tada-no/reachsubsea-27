@@ -6,7 +6,7 @@ export const worldSceneUrl = 'https://reach-world-tada.vercel.app/';
 // link into the world goes to /3d-world/explore/ (src/pages/3d-world/explore.astro), which frames the scene full
 // height and passes `?zone=N` and `?careers=1` through. Only the in-place poster embeds load `worldSceneUrl` directly.
 export const worldPath = '/3d-world/explore/';
-export const worldLabel = 'Explore Reach in interactive 3D';
+export const worldLabel = 'Explore Reach in 3D';
 // Landing page (6 Oct 2026, client screens PDF p28–29): Home › Explore 3D World (Q108: it spans the service lines,
 // the fleet and Careers, so it sits on its own rather than under Services). Site-wide entries (the Services menu
 // strip, footer, overview links) go here; its Launch button and zone cards open the world.

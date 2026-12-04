@@ -26,6 +26,8 @@ Changed: the /3d-world/ hero lead, the How it works cards (now two: "Switch betw
 
 4 Dec 2026, once the films were all rendered (reach-world-video, all four zones; Ross: "can you make the image cards now"): new How it works stills shot from the film version at 1200 × 800, `world-step-zones.jpg` (the welcome panel, no careers card) and `world-step-panel.jpg` (Reach Remote 1's panel, no "Watch the launch"); `world-step-tour.jpg` deleted, unused. Zone 1 assets renamed to the world's own: Viking Vigor 1 · Surveyor · Supporter (were Vessel 1 · Surveyor ROV · Supporter ROV). The four zone card images still match the films' overviews and are kept.
 
+4 Dec 2026: the menu's 3D World button drops "interactive", now "Explore Reach in 3D" (`worldLabel` in world.ts; Services menu strip and navigation), so it promises no free movement and matches the landing page's heading (Ross: "yes, change it"). Prototype only: the WordPress "World label" in Reach Settings stays "Explore Reach in interactive 3D" until the 3D World goes back in (Ross: "just updates to the gitpage"). The three 3D World FAQs, with the film wording, were published on WordPress the same day (Ross: "add the new 3d world faqs to the live site"; the developer's drafts updated, slugs kept).
+
 ### Q191. gWatch ROV photo without the Octio logo (26 Nov 2026)
 
 Ross sent a new photo to replace `rov-zeerov-gwatch.jpg` ("the old/current one has an Octio logo on it"): a Supporter WROV carrying a Reach-branded gWatch unit just above the sea, 2000 × 1289, saved at 1240 × 799 under the same name so WordPress only replaces the file. Used on the Monitoring intro, the ASUMO project (its page, the Projects list, related cards such as DIGIMON), the Survey & monitoring equipment asset and a Home LinkedIn post. Checked at 1440, 1100, 800 and 375 and the production build. Still showing Octio: `project-ormen-lange.jpg` (Ormen Lange gravimetry project). Later the same day the file was renamed `gWatch2020-REACH-web.jpg` to match the WordPress upload (Ross: "Update the git site with the new gWatch image name"); the live site serves it as `gWatch2020-REACH-web-scaled-e1795693403553.jpg`, slightly tighter crop.
@@ -1127,7 +1129,7 @@ Context: Ross: the two notes are best under the intro text, then steps 1, 2, 3 c
 
 ### Q98. Explore 3D World: hero meta moves into How it works, redesigned (6 Oct 2026)
 Context: Ross: the hero heading ran into the vessel, and the two hero notes ("Best on a computer or tablet", "Runs in your browser") belong in the first block under the pills, which could be designed better. It was a plain list beside a heading.
-- [x] Hero heading "Explore Reach in 3D" (was "Explore our operations in 3D"): one line from 800 up, clear of the vessel; matches the menu's "Explore Reach in interactive 3D"
+- [x] Hero heading "Explore Reach in 3D" (was "Explore our operations in 3D"): one line from 800 up, clear of the vessel; matches the menu's "Explore Reach in 3D" (was "…in interactive 3D" until 4 Dec 2026, Q192)
 - [x] How it works = Split media Image with the text column as one piece: heading, short intro, three tighter steps, then the two notes as a Meta row
 - [x] Media: the world's own film of the Surveyor with its pin (`video/world-surveyor-loop.mp4`, 1.4 MB, 16 s, fades in and out of blue so it loops softly), so "click any asset" is shown. Loads and plays only in view, never under reduced motion or Save-Data, pause control
 - [x] New, reusable: Media frame `loop`; Split media `loop` (Image) and `meta` (docs/05 §1, §2.4)
