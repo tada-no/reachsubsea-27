@@ -2,7 +2,7 @@
 // API (Q94, docs/09 §7.1). The scene URL is the published film version of the world (reach-world-video on GitHub Pages, all
 // four zones; Ross, 4 Dec 2026, Q192), in development too, so nothing depends on a local server. It replaced the
 // interactive build on Vercel (reach-world-tada.vercel.app), which is behind a password since 2 Dec 2026. The film
-// version does not read `?zone=` or `?careers=1` yet: every link opens on the welcome panel at Zone 1.
+// version reads `?zone=1`–`4` (reach-world-video a00efc2) and opens on that zone with its card; it has no `?careers=1`.
 export const worldSceneUrl = 'https://tada-no.github.io/reach-world-video/';
 // The scene opens in the site, under the header (Q96, 6 Oct 2026, like the dev site's Unity world today): every
 // link into the world goes to /3d-world/explore/ (src/pages/3d-world/explore.astro), which frames the scene full
